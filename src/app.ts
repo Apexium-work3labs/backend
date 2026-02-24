@@ -2,6 +2,7 @@ import express, { Request, Response } from "express";
 import { StatusCodes } from "http-status-codes";
 import { SuccessResponse } from "./utils/responses";
 import sysLogger from "./utils/logger";
+import { config } from "./config/config";
 import {
   NotFoundErrorHandler,
   RequestErrorHandler,
@@ -33,7 +34,7 @@ const rateLimiter = rateLimit({
 app.use(rateLimiter);
 app.use(helmet());
 app.use(logger("combined"));
-app.set("port", process.env.PORT || 7000);
+app.set("port", config.port);
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(compression());

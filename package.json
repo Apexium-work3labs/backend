@@ -32,7 +32,8 @@
     "pg": "^8.18.0",
     "pino": "^10.3.1",
     "reflect-metadata": "^0.2.2",
-    "typeorm": "^0.3.28"
+    "typeorm": "^0.3.28",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@types/compression": "^1.8.1",
